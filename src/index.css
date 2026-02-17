@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--gov-font-primary);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--gov-font-primary);
+  line-height: var(--gov-line-height-normal);
+  font-weight: var(--gov-font-normal);
+  color: var(--gov-text-primary);
+  background-color: var(--gov-bg-primary);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  font-family: var(--gov-font-primary);
+}
+
+/* Ensure Poppins is applied to all text elements */
+h1, h2, h3, h4, h5, h6,
+p, span, div, a, button, input, textarea, select, label {
+  font-family: var(--gov-font-primary);
+}

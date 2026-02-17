@@ -1,0 +1,233 @@
+.login-container {
+  min-height: 100vh;
+  background: var(--gov-bg-gradient);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--gov-text-white);
+}
+
+.gov-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.logo-icon {
+  font-size: 48px;
+}
+
+.login-header h1 {
+  font-size: var(--gov-font-4xl);
+  font-weight: var(--gov-font-bold);
+  font-family: var(--gov-font-heading);
+  margin: 0;
+  text-shadow: 2px 2px 4px var(--gov-shadow-lg);
+}
+
+.portal-subtitle {
+  font-size: var(--gov-font-lg);
+  opacity: 0.9;
+  margin: 0;
+}
+
+.login-card {
+  background: var(--gov-bg-primary);
+  border-radius: var(--gov-radius-lg);
+  box-shadow: 0 10px 40px var(--gov-shadow-md);
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 30px;
+}
+
+.login-card h2 {
+  color: var(--gov-primary);
+  font-size: var(--gov-font-3xl);
+  font-weight: var(--gov-font-bold);
+  font-family: var(--gov-font-heading);
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: var(--gov-text-secondary);
+  margin: 0 0 30px 0;
+  font-size: var(--gov-font-sm);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gov-spacing-sm);
+}
+
+.form-group label {
+  color: var(--gov-text-primary);
+  font-weight: var(--gov-font-semibold);
+  font-size: var(--gov-font-sm);
+}
+
+.form-group input {
+  padding: 12px 16px;
+  border: 2px solid var(--gov-border-light);
+  border-radius: var(--gov-radius-md);
+  font-size: var(--gov-font-base);
+  font-family: var(--gov-font-primary);
+  transition: all var(--gov-transition-base);
+  background: var(--gov-bg-secondary);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--gov-primary-light);
+  background: var(--gov-bg-primary);
+  box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.1);
+}
+
+.form-group input.error {
+  border-color: var(--gov-error);
+}
+
+.error-message {
+  color: var(--gov-error);
+  font-size: var(--gov-font-xs);
+  margin-top: -5px;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--gov-font-sm);
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--gov-spacing-sm);
+  cursor: pointer;
+  color: var(--gov-text-secondary);
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.forgot-link {
+  color: var(--gov-primary-light);
+  text-decoration: none;
+  font-weight: var(--gov-font-medium);
+  transition: color var(--gov-transition-base);
+}
+
+.forgot-link:hover {
+  color: var(--gov-primary);
+  text-decoration: underline;
+}
+
+.submit-btn {
+  background: var(--gov-primary-gradient);
+  color: var(--gov-text-white);
+  border: none;
+  padding: 14px;
+  border-radius: var(--gov-radius-md);
+  font-size: var(--gov-font-lg);
+  font-weight: var(--gov-font-semibold);
+  font-family: var(--gov-font-primary);
+  cursor: pointer;
+  transition: all var(--gov-transition-base);
+  margin-top: 10px;
+  box-shadow: 0 4px 15px var(--gov-shadow-primary);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(30, 60, 114, 0.4);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--gov-text-secondary);
+  font-size: var(--gov-font-sm);
+}
+
+.register-link {
+  color: var(--gov-primary-light);
+  text-decoration: none;
+  font-weight: var(--gov-font-semibold);
+  transition: color var(--gov-transition-base);
+}
+
+.register-link:hover {
+  color: var(--gov-primary);
+  text-decoration: underline;
+}
+
+.login-footer-info {
+  text-align: center;
+  color: var(--gov-text-light);
+  font-size: var(--gov-font-xs);
+  margin-top: 20px;
+}
+
+.footer-links {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: var(--gov-text-light);
+  text-decoration: none;
+  transition: color var(--gov-transition-base);
+}
+
+.footer-links a:hover {
+  color: var(--gov-text-white);
+  text-decoration: underline;
+}
+
+.footer-links span {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+
+  .login-header h1 {
+    font-size: var(--gov-font-3xl);
+  }
+
+  .logo-icon {
+    font-size: 36px;
+  }
+}

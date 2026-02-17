@@ -1,0 +1,138 @@
+/* Brand.css - Root variables for colors and fonts */
+
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Primary Colors - Government Blue Theme */
+  --gov-primary: #1e3c72;
+  --gov-primary-light: #2a5298;
+  --gov-primary-dark: #152a4f;
+  --gov-primary-gradient: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  
+  /* Secondary Colors */
+  --gov-secondary: #4a90e2;
+  --gov-secondary-light: #6ba3e8;
+  --gov-secondary-dark: #357abd;
+  
+  /* Neutral Colors */
+  --gov-white: #ffffff;
+  --gov-gray-50: #f9f9f9;
+  --gov-gray-100: #f5f5f5;
+  --gov-gray-200: #e0e0e0;
+  --gov-gray-300: #cccccc;
+  --gov-gray-400: #999999;
+  --gov-gray-500: #666666;
+  --gov-gray-600: #555555;
+  --gov-gray-700: #333333;
+  --gov-gray-800: #222222;
+  --gov-gray-900: #111111;
+  
+  /* Status Colors */
+  --gov-success: #28a745;
+  --gov-success-light: #34ce57;
+  --gov-success-dark: #1e7e34;
+  --gov-error: #d32f2f;
+  --gov-error-light: #e57373;
+  --gov-error-dark: #b71c1c;
+  --gov-warning: #ff9800;
+  --gov-warning-light: #ffb74d;
+  --gov-warning-dark: #f57c00;
+  --gov-info: #2196f3;
+  --gov-info-light: #64b5f6;
+  --gov-info-dark: #1976d2;
+  
+  /* Text Colors */
+  --gov-text-primary: #213547;
+  --gov-text-secondary: #666666;
+  --gov-text-muted: #999999;
+  --gov-text-light: rgba(255, 255, 255, 0.9);
+  --gov-text-white: #ffffff;
+  
+  /* Background Colors */
+  --gov-bg-primary: #ffffff;
+  --gov-bg-secondary: #f9f9f9;
+  --gov-bg-dark: #1e3c72;
+  --gov-bg-gradient: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  
+  /* Border Colors */
+  --gov-border-light: #e0e0e0;
+  --gov-border-medium: #cccccc;
+  --gov-border-dark: #999999;
+  
+  /* Shadow Colors */
+  --gov-shadow-sm: rgba(0, 0, 0, 0.1);
+  --gov-shadow-md: rgba(0, 0, 0, 0.2);
+  --gov-shadow-lg: rgba(0, 0, 0, 0.3);
+  --gov-shadow-primary: rgba(30, 60, 114, 0.3);
+  
+  /* Font Families */
+  --gov-font-primary: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  --gov-font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  --gov-font-mono: 'Courier New', 'Monaco', 'Consolas', monospace;
+  
+  /* Font Sizes */
+  --gov-font-xs: 0.75rem;      /* 12px */
+  --gov-font-sm: 0.875rem;     /* 14px */
+  --gov-font-base: 1rem;       /* 16px */
+  --gov-font-lg: 1.125rem;     /* 18px */
+  --gov-font-xl: 1.25rem;      /* 20px */
+  --gov-font-2xl: 1.5rem;      /* 24px */
+  --gov-font-3xl: 1.875rem;    /* 30px */
+  --gov-font-4xl: 2.25rem;     /* 36px */
+  --gov-font-5xl: 3rem;        /* 48px */
+  
+  /* Font Weights */
+  --gov-font-light: 300;
+  --gov-font-normal: 400;
+  --gov-font-medium: 500;
+  --gov-font-semibold: 600;
+  --gov-font-bold: 700;
+  --gov-font-extrabold: 800;
+  
+  /* Line Heights */
+  --gov-line-height-tight: 1.25;
+  --gov-line-height-normal: 1.5;
+  --gov-line-height-relaxed: 1.75;
+  
+  /* Spacing */
+  --gov-spacing-xs: 0.25rem;   /* 4px */
+  --gov-spacing-sm: 0.5rem;    /* 8px */
+  --gov-spacing-md: 1rem;      /* 16px */
+  --gov-spacing-lg: 1.5rem;    /* 24px */
+  --gov-spacing-xl: 2rem;      /* 32px */
+  --gov-spacing-2xl: 3rem;     /* 48px */
+  
+  /* Border Radius */
+  --gov-radius-sm: 4px;
+  --gov-radius-md: 8px;
+  --gov-radius-lg: 12px;
+  --gov-radius-xl: 16px;
+  --gov-radius-full: 9999px;
+  
+  /* Transitions */
+  --gov-transition-fast: 0.15s ease;
+  --gov-transition-base: 0.3s ease;
+  --gov-transition-slow: 0.5s ease;
+  
+  /* Z-Index Layers */
+  --gov-z-dropdown: 1000;
+  --gov-z-sticky: 1020;
+  --gov-z-fixed: 1030;
+  --gov-z-modal-backdrop: 1040;
+  --gov-z-modal: 1050;
+  --gov-z-popover: 1060;
+  --gov-z-tooltip: 1070;
+}
+
+/* Dark mode support (optional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --gov-text-primary: #ffffff;
+    --gov-text-secondary: #cccccc;
+    --gov-bg-primary: #1a1a1a;
+    --gov-bg-secondary: #2a2a2a;
+    --gov-border-light: #404040;
+  }
+}
